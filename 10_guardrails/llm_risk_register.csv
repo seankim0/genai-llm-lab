@@ -1,0 +1,7 @@
+risk_id,risk,impact,control,metric
+R1,Hallucination,High,Grounded response control,Unsupported claim rate
+R2,Retrieval failure,High,Top-k retrieval testing,Retrieval accuracy
+R3,Prompt sensitivity,Medium,Prompt robustness testing,Consistency rate
+R4,Sensitive information,High,Input and output filter,Detection count
+R5,Outdated knowledge,Medium,Source version control,Document age
+R6,Model drift,Medium,Periodic evaluation,Metric deterioration
