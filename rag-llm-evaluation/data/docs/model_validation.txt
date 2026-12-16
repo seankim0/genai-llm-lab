@@ -1,0 +1,1 @@
+Model validation is an independent assessment of a model's conceptual soundness, implementation, and performance. Validation findings should be documented and tracked through remediation.

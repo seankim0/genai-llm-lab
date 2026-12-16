@@ -1,0 +1,4 @@
+{"question":"What does model validation assess?","relevant_docs":["model_validation.txt"],"reference_answer":"Model validation independently assesses conceptual soundness, implementation, and performance."}
+{"question":"What should monitoring track?","relevant_docs":["model_monitoring.txt"],"reference_answer":"Monitoring tracks performance, stability, drift, and limitations."}
+{"question":"What are separate RAG evaluation dimensions?","relevant_docs":["rag_governance.txt"],"reference_answer":"Retrieval relevance and answer faithfulness are separate dimensions."}
+{"question":"What is the company's 2027 budget?","relevant_docs":[],"reference_answer":null}

@@ -1,0 +1,1 @@
+Retrieval-augmented generation (RAG) retrieves relevant passages and supplies them as context for an answer. Retrieval relevance and answer faithfulness are separate evaluation dimensions. An answer should cite supporting sources and abstain when evidence is insufficient.

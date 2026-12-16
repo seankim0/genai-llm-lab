@@ -1,0 +1,1 @@
+Model monitoring tracks performance, stability, drift, and limitations after deployment. Monitoring frequency and thresholds should reflect model risk and intended use.
