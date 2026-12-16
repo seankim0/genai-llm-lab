@@ -111,3 +111,23 @@ git push origin main
 
 - [MLflow Tracking documentation](https://mlflow.org/docs/latest/ml/tracking/)
 - [MLflow Tracking Quickstart](https://mlflow.org/docs/latest/ml/tracking/quickstart)
+
+
+---
+---
+---
+
+
+## Experiment Tracking and Model Selection
+
+The Transformer model completed 120 training steps and achieved its lowest validation loss of 0.6038 at the final step.
+
+Early stopping was not triggered because validation performance continued to improve through the final evaluation.
+
+The model achieved a test loss of 0.4967 and test perplexity of 1.6433.
+
+Although the test metrics were better than the validation metrics, these results should be interpreted cautiously due to the small dataset and repeated text patterns.
+
+This experiment demonstrates the importance of tracking training and validation performance, selecting checkpoints based on validation metrics, and evaluating the selected model on a separate test dataset.
+
+
