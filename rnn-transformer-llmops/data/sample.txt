@@ -1,0 +1,8 @@
+Model validation evaluates model performance, limitations, and business risk.
+Model monitoring checks stability, drift, and outcomes over time.
+GenAI systems require grounded answers, evaluation, and human oversight.
+LLMOps includes reproducible training, tests, metrics, and deployment controls.
+Model validation evaluates model performance, limitations, and business risk.
+Model monitoring checks stability, drift, and outcomes over time.
+GenAI systems require grounded answers, evaluation, and human oversight.
+LLMOps includes reproducible training, tests, metrics, and deployment controls.
